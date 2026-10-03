@@ -63,7 +63,8 @@ export function Footer() {
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-3">
         <div>
           <p className="font-serif text-2xl">Rose Ben</p>
-          <p className="mt-1 text-sm text-muted-foreground">Independent Book Visibility Specialist</p>
+          <p className="mt-1 text-sm">Independent Book Visibility Specialist</p>
+          <p className="text-sm text-muted-foreground">Goodreads/Listopia Visibility Support</p>
           <a href={`mailto:${SITE.email}`} className="mt-4 block text-sm underline decoration-accent underline-offset-4">{SITE.email}</a>
           {socials.length > 0 && (
             <div className="mt-3 flex gap-4 text-sm">
@@ -73,9 +74,12 @@ export function Footer() {
         </div>
         <div className="grid grid-cols-2 gap-2 text-sm">
           {NAV.map((n) => <Link key={n.to} to={n.to} className="text-muted-foreground hover:text-foreground">{n.label}</Link>)}
+          <Link to="/reviews" className="text-muted-foreground hover:text-foreground">Client Feedback</Link>
+          <Link to="/privacy" className="text-muted-foreground hover:text-foreground">Privacy</Link>
+          <Link to="/terms" className="text-muted-foreground hover:text-foreground">Terms</Link>
         </div>
         <p className="text-xs leading-relaxed text-muted-foreground">
-          Rose Ben is an independent book visibility specialist. She is not affiliated with, employed by, endorsed by, or an official representative of Goodreads. Goodreads and Listopia are trademarks/services of their respective owners. Services provided by Rose Ben focus on research, strategy, visibility support, and monitoring. Results such as rankings, votes, sales, reviews, or reader engagement are not guaranteed.
+          Rose Ben is an independent book visibility specialist and is not affiliated with, employed by, endorsed by, or an official representative of Goodreads. Goodreads and Listopia are trademarks/services of their respective owners. Visibility services do not guarantee rankings, votes, reviews, sales, or reader engagement.
         </p>
       </div>
       <div className="border-t border-border py-5 text-center text-xs text-muted-foreground">
