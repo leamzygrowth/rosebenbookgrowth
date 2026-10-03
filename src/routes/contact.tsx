@@ -36,7 +36,7 @@ function Page() {
       return;
     }
     const body = Object.entries(data).map(([k, v]) => `${k}: ${v}`).join("\n");
-    window.location.href = `mailto:${SITE.email}?subject=${encodeURIComponent(`Book enquiry: ${data.bookTitle || ""}`)}&body=${encodeURIComponent(body)}`;
+    window.location.href = `mailto:${SITE.email}?subject=${encodeURIComponent(`Book enquiry: ${data["bookTitle"] || ""}`)}&body=${encodeURIComponent(body)}`;
     setStatus("sent");
   }
 
