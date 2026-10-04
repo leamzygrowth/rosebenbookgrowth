@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { CtaBand, PageHeader, seo } from "@/components/site/Layout";
 import { VerifySection } from "@/components/site/Sections";
+import { ProfileCard } from "@/components/site/Trust";
 import { SITE, SOCIAL_LINKS } from "@/lib/site";
 
 export const Route = createFileRoute("/about")({
