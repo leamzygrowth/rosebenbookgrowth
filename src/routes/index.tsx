@@ -3,6 +3,7 @@ import hero from "@/assets/hero-books.jpg";
 import { TrustNote, seo } from "@/components/site/Layout";
 import { ServicesGrid, StepsList, PricingCards } from "@/components/site/Sections";
 import { Benefits, EveryBook, FinalCta, PromiseSplit, Testimonials, TrustBar, VerifyWho, WhyIndependent } from "@/components/site/Trust";
+import { PROFILE } from "@/lib/trust";
 
 export const Route = createFileRoute("/")({
   head: () =>
