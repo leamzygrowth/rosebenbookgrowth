@@ -202,12 +202,19 @@ const PROMISE = ["Clear communication", "Transparent pricing", "Honest explanati
 const NO_PROMISE = ["Guaranteed Goodreads rankings", "Guaranteed Listopia votes", "Guaranteed book sales", "Guaranteed reviews", "Guaranteed bestseller status", "Guaranteed reader engagement"];
 
 export function PromiseSplit() {
+  const [first] = TESTIMONIALS;
   return (
     <Section eyebrow="Honest limits" title="What I Promise, and What I Don't">
       <div className="grid gap-6 md:grid-cols-2">
         <div className="rounded-lg border border-border bg-card p-8">
           <h3 className="text-2xl">What I Promise</h3>
           <ul className="mt-5 space-y-3">{PROMISE.map((p) => <li key={p} className="flex gap-3"><Check className="mt-0.5 h-5 w-5 shrink-0 text-accent" />{p}</li>)}</ul>
+          {first && (
+            <figure className="mt-6 border-t border-border pt-5">
+              <blockquote className="font-serif text-lg italic leading-relaxed">“{first.review}”</blockquote>
+              <figcaption className="mt-3 text-sm text-muted-foreground">— {first.name}, <em>{first.book}</em></figcaption>
+            </figure>
+          )}
         </div>
         <div className="rounded-lg border border-accent/30 bg-accent-soft p-8">
           <h3 className="text-2xl">What I Don't Promise</h3>

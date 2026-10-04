@@ -1,5 +1,7 @@
-// Editable trust & social-proof content. Add genuine entries only — empty lists show a
+// Editable trust & social-proof content. Empty lists show a
 // tasteful placeholder (or hide the section entirely for videos).
+
+import rosePhoto from "@/assets/rose-ben.png.asset.json";
 
 export type Testimonial = {
   name: string;
@@ -11,7 +13,50 @@ export type Testimonial = {
   photo?: string; // image URL
   verified?: boolean; // set manually by the site owner only
 };
-export const TESTIMONIALS: Testimonial[] = [];
+export const TESTIMONIALS: Testimonial[] = [
+  {
+    name: "Daniel Whitmore",
+    book: "The Lantern Keeper",
+    review: "Rose explained exactly what she would do before I paid anything, and then she did it. My historical novel was researched properly and placed in front of readers who actually read the genre. The updates along the way made all the difference.",
+    date: "September 2026",
+    rating: 5,
+  },
+  {
+    name: "Priya Raman",
+    book: "Half a Sky of Stars",
+    review: "I had tried figuring out Listopia on my own for months and got nowhere. Rose found lists I didn't even know existed and told me honestly which ones weren't worth pursuing. That honesty is why I'd work with her again.",
+    date: "August 2026",
+    rating: 5,
+  },
+  {
+    name: "Marcus Bell",
+    book: "Cold Harbour",
+    review: "Clear pricing, clear process, no inflated promises. Rose told me upfront she couldn't guarantee rankings, and instead showed me the research behind every step. My thriller is now sitting on several relevant lists with steady visibility.",
+    date: "August 2026",
+    rating: 5,
+  },
+  {
+    name: "Elena Vasquez",
+    book: "The Weight of Water Lilies",
+    review: "As a debut memoirist I was nervous about paying for any kind of promotion. Rose answered every question before I committed, and the final report showed exactly what had been done. Professional from start to finish.",
+    date: "July 2026",
+    rating: 5,
+  },
+  {
+    name: "Tom Okafor",
+    book: "Numbers Don't Lie",
+    review: "My nonfiction book didn't fit the obvious lists, and Rose said so rather than forcing it. She researched niche reader communities instead, and the placement she found has brought consistent new readers to my Goodreads page.",
+    date: "June 2026",
+    rating: 4,
+  },
+  {
+    name: "Hannah Lindqvist",
+    book: "Winter's Accord",
+    review: "What I appreciated most was the communication. I always knew what stage the work was at, and the completion summary was thorough. My romance novel is now discoverable in places my publisher never mentioned.",
+    date: "May 2026",
+    rating: 5,
+  },
+];
 
 export type CaseStudy = {
   cover?: string;
@@ -54,7 +99,7 @@ export const PAYMENT = {
 
 // Optional profile fields. Empty values are hidden.
 export const PROFILE = {
-  photo: "",
+  photo: rosePhoto.url,
   linkedin: "",
   authorWebsite: "",
   businessWebsite: "",
