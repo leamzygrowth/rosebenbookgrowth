@@ -1,8 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import hero from "@/assets/hero-books.jpg";
-import { CtaBand, TrustNote, seo } from "@/components/site/Layout";
-import { ServicesGrid, StepsList, VerifySection, PricingCards } from "@/components/site/Sections";
-import { TESTIMONIALS } from "@/lib/site";
+import { TrustNote, seo } from "@/components/site/Layout";
+import { ServicesGrid, StepsList, PricingCards } from "@/components/site/Sections";
+import { Benefits, EveryBook, FinalCta, PromiseSplit, Testimonials, TrustBar, VerifyWho, WhyIndependent } from "@/components/site/Trust";
 
 export const Route = createFileRoute("/")({
   head: () =>
@@ -14,7 +14,6 @@ export const Route = createFileRoute("/")({
   component: Home,
 });
 
-const TRUST = ["Independent Service", "Transparent Pricing", "Direct Communication", "No Goodreads Affiliation"];
 
 function Home() {
   return (
@@ -40,11 +39,7 @@ function Home() {
         <img src={hero} alt="A stack of cloth-bound books beside an open notebook and reading glasses" width={1280} height={1600} className="aspect-[4/5] w-full rounded-lg object-cover" />
       </section>
 
-      <div className="border-y border-border bg-secondary">
-        <ul className="mx-auto flex max-w-6xl flex-wrap justify-center gap-x-10 gap-y-2 px-5 py-4 text-sm font-medium">
-          {TRUST.map((t) => <li key={t} className="flex items-center gap-2"><span className="h-1 w-1 rounded-full bg-accent" />{t}</li>)}
-        </ul>
-      </div>
+      <TrustBar />
 
       <section className="mx-auto mt-24 grid max-w-6xl gap-10 px-5 md:grid-cols-2">
         <div>
@@ -73,6 +68,8 @@ function Home() {
         <p className="mt-8 text-center font-serif text-2xl italic">The goal is better discovery, not artificial popularity.</p>
       </section>
 
+      <Benefits />
+
       <section className="mx-auto mt-24 max-w-6xl px-5">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div><p className="eyebrow">Process</p><h2 className="mt-3 text-4xl md:text-5xl">How It Works</h2></div>
@@ -81,7 +78,10 @@ function Home() {
         <div className="mt-8"><StepsList /></div>
       </section>
 
-      <VerifySection />
+      <EveryBook />
+      <VerifyWho />
+      <WhyIndependent />
+      <PromiseSplit />
 
       <section className="mx-auto mt-24 max-w-6xl px-5">
         <p className="eyebrow">Pricing</p>
@@ -90,21 +90,8 @@ function Home() {
         <PricingCards />
       </section>
 
-      {TESTIMONIALS.length > 0 && (
-        <section className="mx-auto mt-24 max-w-6xl px-5">
-          <h2 className="text-4xl">From authors</h2>
-          <div className="mt-8 grid gap-6 md:grid-cols-2">
-            {TESTIMONIALS.map((t) => (
-              <figure key={t.name} className="rounded-lg border border-border bg-card p-8">
-                <blockquote className="font-serif text-xl">“{t.quote}”</blockquote>
-                <figcaption className="mt-4 text-sm text-muted-foreground">{t.name}{t.book ? `, ${t.book}` : ""}</figcaption>
-              </figure>
-            ))}
-          </div>
-        </section>
-      )}
-
-      <CtaBand />
+      <Testimonials />
+      <FinalCta />
     </>
   );
 }
