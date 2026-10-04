@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { CtaBand, PageHeader, TrustNote, seo } from "@/components/site/Layout";
+import { PayingFor, PaymentInfo } from "@/components/site/Trust";
 import { PaymentTransparency, PricingCards, VerifySection } from "@/components/site/Sections";
 
 export const Route = createFileRoute("/pricing")({
@@ -18,6 +19,8 @@ function Page() {
         <PricingCards />
         <PaymentTransparency />
       </section>
+      <PayingFor />
+      <PaymentInfo />
       <VerifySection />
       <CtaBand title="Not sure which package fits? Ask first." />
     </>
