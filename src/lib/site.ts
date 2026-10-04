@@ -126,7 +126,17 @@ export const FAQ: { q: string; a: string }[] = [
     q: "What happens after I pay?",
     a: "I confirm your book details and package by email, review the book, and begin researching relevant Listopia opportunities. I then carry out the agreed visibility work and send you an update describing what was done. There are no automatic or guaranteed results — you'll receive a clear account of the work completed.",
   },
+  {
+    q: "How do I know you're legitimate?",
+    a: "I'm an independent service provider. This website sets out my identity, direct contact information, a clear description of the service, pricing, service terms, and client feedback where authors have given permission to share it. You're welcome to email me with any questions before deciding.",
+  },
+  { q: "Are you a Goodreads employee?", a: "No." },
+  { q: "Are you a Goodreads partner?", a: "No. If that ever changes, it will only be stated here once it can be independently verified." },
+  { q: "Can I speak with you before paying?", a: "Yes. Email me or use the contact form and I'll reply personally." },
+  { q: "Can I see examples of your work?", a: "Genuine case studies and examples are published on the Client Feedback page as authors give permission to share them. You can also ask me directly about the kind of work involved." },
+  { q: "Can I verify client testimonials?", a: "Where permission and appropriate information are available, testimonials include the author's name, book, website, or other publicly verifiable information." },
+  { q: "What if I don't understand something?", a: "Contact me directly before purchasing. I'd rather explain something twice than have you pay for a service you're unsure about." },
+  { q: "Do you guarantee results?", a: "No. Goodreads/Listopia is reader-driven, so rankings, votes, sales and reader response are outside my control." },
 ];
 
-// Testimonials stay hidden until at least one real, verified testimonial is added.
-export const TESTIMONIALS: { quote: string; name: string; book?: string }[] = [];
+// Testimonials, case studies, stories and videos live in src/lib/trust.ts
