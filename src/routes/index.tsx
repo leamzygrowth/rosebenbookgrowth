@@ -45,6 +45,7 @@ function Home() {
         <div>
           <p className="eyebrow">Who you're working with</p>
           <h2 className="mt-3 text-4xl md:text-5xl">Who You're Working With</h2>
+          <img src={PROFILE.photo} alt="Rose Ben, independent book visibility specialist" loading="lazy" className="mt-8 aspect-[4/5] w-full max-w-xs rounded-lg object-cover" />
         </div>
         <div className="space-y-4 text-lg leading-relaxed">
           <p>I'm Rose Ben, an independent book visibility specialist focused on helping authors improve book discovery through Goodreads and Listopia.</p>
