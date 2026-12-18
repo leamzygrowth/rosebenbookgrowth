@@ -3,7 +3,7 @@ import { CtaBand, PageHeader, TrustNote, seo } from "@/components/site/Layout";
 import { ServicesGrid, StepsList } from "@/components/site/Sections";
 
 export const Route = createFileRoute("/how-it-works")({
-  head: () => seo("How It Works — Rose Ben", "A simple five-step process: book review, Listopia research, strategy, visibility work and updates.", "/how-it-works"),
+  head: () => seo("How It Works — Suzanne Leamy", "A simple five-step process: book review, Listopia research, strategy, visibility work and updates.", "/how-it-works"),
   component: Page,
 });
 

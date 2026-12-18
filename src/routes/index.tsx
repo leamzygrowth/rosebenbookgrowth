@@ -8,7 +8,7 @@ import { PROFILE } from "@/lib/trust";
 export const Route = createFileRoute("/")({
   head: () =>
     seo(
-      "Rose Ben | Independent Goodreads Listopia Visibility Support",
+      "Suzanne Leamy | Independent Goodreads Listopia Visibility Support",
       "Independent Goodreads Listopia research, list targeting, visibility support and monitoring for published authors. Transparent pricing, no Goodreads affiliation.",
       "/",
     ),
@@ -46,16 +46,16 @@ function Home() {
         <div>
           <p className="eyebrow">Who you're working with</p>
           <h2 className="mt-3 text-4xl md:text-5xl">Who You're Working With</h2>
-          <img src={PROFILE.photo} alt="Rose Ben, independent book visibility specialist" loading="lazy" className="mt-8 aspect-[4/5] w-full max-w-xs rounded-lg object-cover" />
+          <img src={PROFILE.photo} alt="Suzanne Leamy, independent book visibility specialist" loading="lazy" className="mt-8 aspect-[4/5] w-full max-w-xs rounded-lg object-cover" />
         </div>
         <div className="space-y-4 text-lg leading-relaxed">
-          <p>I'm Rose Ben, an independent book visibility specialist focused on helping authors improve book discovery through Goodreads and Listopia.</p>
+          <p>I'm Suzanne Leamy, an independent book visibility specialist focused on helping authors improve book discovery through Goodreads and Listopia.</p>
           <p className="text-muted-foreground">I work directly with authors and charge for the research, strategy, outreach, placement support, and monitoring involved in the visibility process. <strong className="text-foreground">I am not employed by Goodreads and do not represent Goodreads.</strong></p>
           <div className="rounded-lg border border-border bg-card p-6 text-base">
             <h3 className="text-2xl">Transparency matters</h3>
             <p className="mt-2 text-muted-foreground">Before working with an independent service provider, authors should know exactly who they are dealing with.</p>
             <ul className="mt-4 grid gap-1.5 sm:grid-cols-2">
-              {["Real business contact email", "Clear description of services", "Transparent pricing", "What is and isn't guaranteed", "Direct communication with Rose", "No claim of Goodreads affiliation", "No promises of sales or rankings"].map((i) => (
+              {["Real business contact email", "Clear description of services", "Transparent pricing", "What is and isn't guaranteed", "Direct communication with Suzanne", "No claim of Goodreads affiliation", "No promises of sales or rankings"].map((i) => (
                 <li key={i} className="flex gap-2"><span className="text-accent">—</span>{i}</li>
               ))}
             </ul>

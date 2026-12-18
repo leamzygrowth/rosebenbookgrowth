@@ -79,7 +79,7 @@ export function VerifySection() {
               </li>
             ))}
           </ul>
-          <Link to="/contact" className="btn-primary mt-8">Have Questions Before Starting? Contact Rose</Link>
+          <Link to="/contact" className="btn-primary mt-8">Have Questions Before Starting? Contact Suzanne</Link>
         </div>
       </div>
     </section>

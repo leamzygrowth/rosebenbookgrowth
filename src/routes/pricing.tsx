@@ -4,7 +4,7 @@ import { PayingFor, PaymentInfo } from "@/components/site/Trust";
 import { PaymentTransparency, PricingCards, VerifySection } from "@/components/site/Sections";
 
 export const Route = createFileRoute("/pricing")({
-  head: () => seo("Pricing — Rose Ben", "Transparent per-book pricing for Listopia visibility support, with a clear list of what your payment covers and what is not guaranteed.", "/pricing"),
+  head: () => seo("Pricing — Suzanne Leamy", "Transparent per-book pricing for Listopia visibility support, with a clear list of what your payment covers and what is not guaranteed.", "/pricing"),
   component: Page,
 });
 

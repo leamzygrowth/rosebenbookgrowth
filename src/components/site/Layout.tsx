@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { useState, type ReactNode } from "react";
 import { Menu, X } from "lucide-react";
 import { SITE, SOCIAL_LINKS } from "@/lib/site";
+import leamzyLogo from "@/assets/leamzy-growth-logo.png.asset.json";
 
 const NAV = [
   { to: "/", label: "Home" },
@@ -18,10 +19,13 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
-        <Link to="/" className="leading-tight" onClick={() => setOpen(false)}>
-          <span className="block font-serif text-xl">Rose Ben</span>
-          <span className="block text-[0.7rem] uppercase tracking-[0.14em] text-muted-foreground">
-            Independent Book Visibility Specialist
+        <Link to="/" className="flex items-center gap-3 leading-tight" onClick={() => setOpen(false)}>
+          <img src={leamzyLogo.url} alt="Leamzy Growth" width={90} height={69} className="h-12 w-auto object-contain" />
+          <span>
+            <span className="block font-serif text-xl">{SITE.name}</span>
+            <span className="block text-[0.7rem] uppercase tracking-[0.14em] text-muted-foreground">
+              Independent Book Visibility Specialist
+            </span>
           </span>
         </Link>
         <nav className="hidden items-center gap-6 lg:flex" aria-label="Main">
@@ -62,7 +66,8 @@ export function Footer() {
     <footer className="mt-24 border-t border-border bg-secondary">
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-3">
         <div>
-          <p className="font-serif text-2xl">Rose Ben</p>
+          <img src={leamzyLogo.url} alt="Leamzy Growth" width={117} height={89} className="mb-3 h-16 w-auto object-contain" />
+          <p className="font-serif text-2xl">{SITE.name}</p>
           <p className="mt-1 text-sm">Independent Book Visibility Specialist</p>
           <p className="text-sm text-muted-foreground">Goodreads/Listopia Visibility Support</p>
           <a href={`mailto:${SITE.email}`} className="mt-4 block text-sm underline decoration-accent underline-offset-4">{SITE.email}</a>
@@ -79,11 +84,11 @@ export function Footer() {
           <Link to="/terms" className="text-muted-foreground hover:text-foreground">Terms</Link>
         </div>
         <p className="text-xs leading-relaxed text-muted-foreground">
-          Rose Ben is an independent book visibility specialist and is not affiliated with, employed by, endorsed by, or an official representative of Goodreads. Goodreads and Listopia are trademarks/services of their respective owners. Visibility services do not guarantee rankings, votes, reviews, sales, or reader engagement.
+          Suzanne Leamy is an independent book visibility specialist and is not affiliated with, employed by, endorsed by, or an official representative of Goodreads. Goodreads and Listopia are trademarks/services of their respective owners. Visibility services do not guarantee rankings, votes, reviews, sales, or reader engagement.
         </p>
       </div>
       <div className="border-t border-border py-5 text-center text-xs text-muted-foreground">
-        © {new Date().getFullYear()} Rose Ben. All rights reserved.
+        © {new Date().getFullYear()} Suzanne Leamy. All rights reserved.
       </div>
     </footer>
   );

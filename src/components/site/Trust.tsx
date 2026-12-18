@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { BadgeCheck, Check, ChevronDown, ExternalLink, Mail, Star, X } from "lucide-react";
 import { SITE } from "@/lib/site";
-import { AUTHOR_STORIES, CASE_STUDIES, PAYMENT, PROFILE, TESTIMONIALS, VIDEO_TESTIMONIALS } from "@/lib/trust";
+import { AUTHOR_STORIES, CASE_STUDIES, PAYMENT, PROFILE, TEAM_MEMBERS, TESTIMONIALS, VIDEO_TESTIMONIALS } from "@/lib/trust";
 
 function Section({ eyebrow, title, intro, children, className = "" }: { eyebrow?: string; title: string; intro?: string; children: React.ReactNode; className?: string }) {
   return (
@@ -38,9 +38,9 @@ export function TrustBar() {
 
 export function Testimonials() {
   return (
-    <Section eyebrow="Client feedback" title="What Authors Say" intro="Hear directly from authors who have worked with Rose.">
+    <Section eyebrow="Client feedback" title="What Authors Say" intro="Hear directly from authors who have worked with Suzanne.">
       {TESTIMONIALS.length === 0 ? (
-        <Placeholder>Author feedback will appear here as more clients share their experience working with Rose.</Placeholder>
+        <Placeholder>Author feedback will appear here as more clients share their experience working with Suzanne.</Placeholder>
       ) : (
         <div className="-mx-5 flex snap-x snap-mandatory gap-5 overflow-x-auto px-5 pb-4 md:mx-0 md:grid md:grid-cols-2 md:overflow-visible md:px-0 lg:grid-cols-3">
           {TESTIMONIALS.map((t) => (
@@ -176,7 +176,7 @@ export function Benefits() {
 }
 
 const WHY = [
-  ["Personal Attention", "Authors communicate directly with Rose rather than being passed through a large anonymous agency."],
+  ["Personal Attention", "Authors communicate directly with Suzanne rather than being passed through a large anonymous agency."],
   ["Book-Specific Research", "The strategy starts with the individual book rather than a generic promotion package."],
   ["Clear Expectations", "Authors know what the service includes before they pay."],
   ["Honest Boundaries", "The service does not claim control over Goodreads rankings, votes, sales, or reader behavior."],
@@ -226,7 +226,7 @@ export function PromiseSplit() {
   );
 }
 
-const CHECKLIST = ["Direct contact with Rose Ben", "Clear business email", "Public explanation of services", "Transparent pricing", "Clear service terms", "No claim of Goodreads affiliation", "Opportunity to ask questions before payment", "Clear explanation of what happens after payment"];
+const CHECKLIST = ["Direct contact with Suzanne Leamy", "Clear business email", "Public explanation of services", "Transparent pricing", "Clear service terms", "No claim of Goodreads affiliation", "Opportunity to ask questions before payment", "Clear explanation of what happens after payment"];
 
 export function VerifyWho() {
   return (
@@ -254,7 +254,7 @@ export function PayingFor() {
       <ol className="grid gap-x-8 gap-y-3 sm:grid-cols-2">
         {PAYING.map((p, i) => <li key={p} className="flex gap-4 border-b border-border pb-3"><span className="font-serif text-accent">{String(i + 1).padStart(2, "0")}</span>{p}</li>)}
       </ol>
-      <p className="mt-8 rounded-lg border border-border bg-card p-6 text-lg">You are paying Rose for professional research and visibility services. <strong>You are not paying Goodreads for votes, rankings, or endorsement.</strong></p>
+      <p className="mt-8 rounded-lg border border-border bg-card p-6 text-lg">You are paying Suzanne for professional research and visibility services. <strong>You are not paying Goodreads for votes, rankings, or endorsement.</strong></p>
     </Section>
   );
 }
@@ -295,7 +295,7 @@ export function FinalCta() {
         <h2 className="text-4xl md:text-5xl">Still Have Questions?</h2>
         <p className="mx-auto mt-4 max-w-xl text-lg text-muted-foreground">You should feel comfortable understanding the service before you pay for it. If something isn't clear, ask.</p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
-          <Link to="/contact" className="btn-primary">Ask Rose a Question</Link>
+          <Link to="/contact" className="btn-primary">Ask Suzanne a Question</Link>
           <Link to="/pricing" className="btn-outline">See Pricing</Link>
         </div>
       </div>
@@ -311,18 +311,38 @@ export function ProfileCard() {
   return (
     <div className="rounded-lg border border-border bg-card p-6">
       {PROFILE.photo ? (
-        <img src={PROFILE.photo} alt="Rose Ben" className="aspect-[4/5] w-full rounded object-cover" />
+        <img src={PROFILE.photo} alt="Suzanne Leamy" className="aspect-[4/5] w-full rounded object-cover" />
       ) : (
         <div className="flex aspect-[4/5] flex-col items-center justify-center rounded bg-secondary">
-          <span className="font-serif text-6xl text-accent">RB</span>
+          <span className="font-serif text-6xl text-accent">SL</span>
           <span className="mt-2 text-xs uppercase tracking-widest text-muted-foreground">Photo coming soon</span>
         </div>
       )}
-      <p className="mt-5 font-serif text-2xl">Rose Ben</p>
+      <p className="mt-5 font-serif text-2xl">Suzanne Leamy</p>
       <p className="text-sm">Independent Book Visibility Specialist</p>
       <p className="text-sm text-muted-foreground">Goodreads/Listopia Visibility Support</p>
       <a href={`mailto:${SITE.email}`} className="mt-4 flex items-center gap-2 break-all text-sm text-accent underline underline-offset-2"><Mail className="h-4 w-4 shrink-0" />{SITE.email}</a>
       {links.length > 0 && <ul className="mt-4 space-y-1 border-t border-border pt-4 text-sm">{links.map(([l, u]) => <li key={l}><a href={u} target="_blank" rel="noreferrer" className="underline">{l}</a></li>)}</ul>}
     </div>
+  );
+}
+
+export function TeamSection() {
+  return (
+    <section className="mx-auto mt-20 max-w-5xl px-5">
+      <p className="eyebrow">Our Team</p>
+      <h2 className="mt-3 text-4xl md:text-5xl">Meet the Team</h2>
+      <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {TEAM_MEMBERS.map((member) => (
+          <article key={member.name} className="overflow-hidden rounded-lg border border-border bg-card">
+            <img src={member.photo} alt={member.name} width={400} height={400} loading="lazy" className="aspect-square w-full object-cover" />
+            <div className="p-6">
+              <h3 className="font-serif text-2xl">{member.name}</h3>
+              <p className="mt-1 text-sm text-muted-foreground">{member.title}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
   );
 }

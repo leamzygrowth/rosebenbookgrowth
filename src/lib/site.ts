@@ -1,7 +1,7 @@
 // Central, editable site content. Update prices, FAQ, social links and testimonials here.
 
 export const SITE = {
-  name: "Rose Ben",
+  name: "Suzanne Leamy",
   tagline: "Independent Book Visibility Specialist",
   email: "roseben.bookgrowth@gmail.com",
   // Optional: paste a Formspree (or similar) endpoint to receive form submissions directly.

@@ -6,7 +6,7 @@ import { SITE } from "@/lib/site";
 
 export const Route = createFileRoute("/contact")({
   validateSearch: (s) => z.object({ plan: z.string().optional() }).parse(s),
-  head: () => seo("Contact Rose Ben — Ask About Your Book", "Send your book details or ask a question before starting. Direct contact with Rose Ben, independent book visibility specialist.", "/contact"),
+  head: () => seo("Contact Suzanne Leamy — Ask About Your Book", "Send your book details or ask a question before starting. Direct contact with Suzanne Leamy, independent book visibility specialist.", "/contact"),
   component: Page,
 });
 
@@ -40,7 +40,7 @@ function Page() {
 
   return (
     <>
-      <PageHeader eyebrow="Contact" title="Have a Question About Your Book? Talk to Rose.">
+      <PageHeader eyebrow="Contact" title="Have a Question About Your Book? Talk to Suzanne.">
         <p>You don't have to commit before understanding the service. Send your book details or ask your questions directly.</p>
       </PageHeader>
       <section className="mx-auto grid max-w-5xl gap-12 px-5 md:grid-cols-[1.5fr_1fr]">
@@ -57,7 +57,7 @@ function Page() {
           </label>
           <div className="sm:col-span-2">
             <button type="submit" disabled={status === "sending"} className="btn-primary w-full sm:w-auto">
-              {status === "sending" ? "Sending…" : "Contact Rose"}
+              {status === "sending" ? "Sending…" : "Contact Suzanne"}
             </button>
             {status === "sent" && <p className="mt-3 text-sm text-accent">Thank you — your details are on their way. I'll reply by email.</p>}
             {status === "error" && <p className="mt-3 text-sm text-destructive">Something went wrong. Please email me directly at {SITE.email}.</p>}
@@ -66,7 +66,7 @@ function Page() {
         </form>
         <aside className="space-y-6">
           <div>
-            <p className="font-serif text-2xl">Rose Ben</p>
+            <p className="font-serif text-2xl">Suzanne Leamy</p>
             <p className="text-sm text-muted-foreground">Independent Book Visibility Specialist</p>
             <a href={`mailto:${SITE.email}`} className="mt-1 block break-all text-accent underline underline-offset-4">{SITE.email}</a>
           </div>

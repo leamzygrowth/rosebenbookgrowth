@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { CtaBand, PageHeader, seo } from "@/components/site/Layout";
 
 export const Route = createFileRoute("/listopia")({
-  head: () => seo("What Is Goodreads Listopia? — Rose Ben", "A plain-language guide to Goodreads Listopia, why relevant lists matter for book discovery, and what no service can guarantee.", "/listopia"),
+  head: () => seo("What Is Goodreads Listopia? — Suzanne Leamy", "A plain-language guide to Goodreads Listopia, why relevant lists matter for book discovery, and what no service can guarantee.", "/listopia"),
   component: Page,
 });
 
@@ -34,7 +34,7 @@ function Page() {
         <div className="rounded-lg border border-accent/30 bg-accent-soft p-8">
           <p className="eyebrow">Important</p>
           <p className="mt-3 text-lg leading-relaxed">Listopia is reader-driven. List rankings and votes can change, and no independent service can legitimately guarantee a specific ranking, number of votes, sales, or reader response.</p>
-          <p className="mt-4 text-sm text-muted-foreground">Rose Ben is independent and is not affiliated with, employed by, or endorsed by Goodreads.</p>
+          <p className="mt-4 text-sm text-muted-foreground">Suzanne Leamy is independent and is not affiliated with, employed by, or endorsed by Goodreads.</p>
         </div>
       </section>
       <CtaBand />

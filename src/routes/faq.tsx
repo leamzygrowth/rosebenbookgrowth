@@ -3,7 +3,7 @@ import { CtaBand, PageHeader, seo } from "@/components/site/Layout";
 import { FAQ } from "@/lib/site";
 
 export const Route = createFileRoute("/faq")({
-  head: () => seo("FAQ — Rose Ben", "Honest answers about Goodreads affiliation, what you pay for, guarantees, passwords, timing and what happens after you pay.", "/faq"),
+  head: () => seo("FAQ — Suzanne Leamy", "Honest answers about Goodreads affiliation, what you pay for, guarantees, passwords, timing and what happens after you pay.", "/faq"),
   component: Page,
 });
 

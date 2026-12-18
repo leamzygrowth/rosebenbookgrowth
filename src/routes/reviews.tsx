@@ -3,7 +3,7 @@ import { PageHeader, seo } from "@/components/site/Layout";
 import { AuthorStories, CaseStudies, FinalCta, RealFeedbackNote, Testimonials, VideoTestimonials } from "@/components/site/Trust";
 
 export const Route = createFileRoute("/reviews")({
-  head: () => seo("Client Feedback & Case Studies — Rose Ben", "Genuine author feedback, case studies and author stories, shared with permission from authors who have worked with Rose Ben.", "/reviews"),
+  head: () => seo("Client Feedback & Case Studies — Suzanne Leamy", "Genuine author feedback, case studies and author stories, shared with permission from authors who have worked with Suzanne Leamy.", "/reviews"),
   component: Page,
 });
 
